@@ -7,6 +7,10 @@ An end-to-end Machine Learning project that identifies potentially fraudulent fi
 
 Financial fraud detection is challenging because fraudulent transactions represent a very small proportion of all transactions. This project uses machine learning to identify suspicious transactions while handling severe class imbalance.
 
+## Live Demo
+
+🚀 **Try the application here:** [Transaction Fraud Detection App](https://transaction-fraud-detection-git-t5jdqrcpsrpgzbg4hxacrn.streamlit.app/)
+
 ### Objectives
 
 - Analyze financial transaction data.
